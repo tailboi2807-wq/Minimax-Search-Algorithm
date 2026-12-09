@@ -1,6 +1,6 @@
 <h1>ExpNo 6 : Implement Minimax Search Algorithm for a Simple TIC-TAC-TOE game</h1> 
-<h3>Name: SANTHOSH SUDHAKAR</h3>
-<h3>Register Number: 212224040296 </h3>
+<h3>Name: MUKESH M</h3>
+<h3>Register Number: 212225240093 </h3>
 <h3>Date: 27-11-2026<h3>
 <H3>Aim:</H3>
 <p>
